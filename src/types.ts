@@ -11,6 +11,7 @@ export interface SiteConfig {
   instagramUrl: string;
   facebookUrl: string;
   whatsappNumber: string;
+  maintenanceMode?: boolean;
 }
 
 export interface ContentBlock {
