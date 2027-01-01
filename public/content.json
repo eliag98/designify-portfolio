@@ -21,7 +21,12 @@
       "shortDescription": "Minimalist café logo suite, color system, and double-sided loyalty punch cards.",
       "fullDescription": "Designed a cohesive visual identity from scratch in Adobe Illustrator, including custom vector typography, brand guidelines, and 350gsm matte-laminated loyalty punch cards ready for offset print.",
       "imageUrl": "./images/sample-brand.jpg",
-      "tags": ["Vector", "Branding", "Loyalty Card", "Illustrator"],
+      "tags": [
+        "Vector",
+        "Branding",
+        "Loyalty Card",
+        "Illustrator"
+      ],
       "externalLink": "",
       "date": "2027-01"
     },
@@ -29,13 +34,18 @@
       "id": "blk-graphic-02",
       "type": "project",
       "visible": true,
-      "featured": false,
+      "featured": true,
       "title": "Botanical Engagement & Event Invite Suite",
       "category": "Graphic Design",
       "shortDescription": "Print-ready invitation templates with metallic foil vector accents and envelope seals.",
       "fullDescription": "Bespoke engagement invitation suite crafted with scalable vector linework, CMYK print calibration, and matching RSVP and table card templates.",
       "imageUrl": "./images/sample-invite.jpg",
-      "tags": ["Event Cards", "Print Template", "CMYK", "Vector"],
+      "tags": [
+        "Event Cards",
+        "Print Template",
+        "CMYK",
+        "Vector"
+      ],
       "externalLink": "",
       "date": "2026-12"
     },
@@ -43,13 +53,18 @@
       "id": "blk-print-01",
       "type": "project",
       "visible": true,
-      "featured": true,
+      "featured": false,
       "title": "Heat-Sensitive Magic Mug — Eclipse Edition",
       "category": "Custom Prints",
       "shortDescription": "Matte black thermal mug revealing vibrant full-wrap artwork when hot.",
       "fullDescription": "High-resolution 300 DPI sublimation wrap engineered for 11oz magic heat-sensitive ceramic mugs. Color-profiled for crisp gradients and sharp dark blacks under heat press transfer.",
       "imageUrl": "./images/sample-magic-mug.jpg",
-      "tags": ["Magic Mug", "Sublimation", "Custom Print", "300 DPI"],
+      "tags": [
+        "Magic Mug",
+        "Sublimation",
+        "Custom Print",
+        "300 DPI"
+      ],
       "externalLink": "",
       "date": "2027-01"
     },
@@ -63,37 +78,50 @@
       "shortDescription": "Scratch-resistant UV-printed protective cases with custom geometric artwork.",
       "fullDescription": "Custom vector illustrations adapted for multiple smartphone camera cutouts with edge-to-edge bleed alignment and durable matte finish.",
       "imageUrl": "./images/sample-phone-case.jpg",
-      "tags": ["Phone Case", "UV Print", "Vector Art"],
+      "tags": [
+        "Phone Case",
+        "UV Print",
+        "Vector Art"
+      ],
       "externalLink": "",
       "date": "2026-11"
-    },
-    {
-      "id": "blk-3d-01",
-      "type": "project",
-      "visible": true,
-      "featured": true,
-      "title": "Modular Desk & Studio Cable Organizer (STL)",
-      "category": "3D Modeling",
-      "shortDescription": "Clean parametric 3D-printable desk dock modeled in Blender.",
-      "fullDescription": "Precision-modeled in Blender with manifold geometry and support-free overhangs, sliced and tested in matte charcoal PLA+ filament for clean desktop organization.",
-      "imageUrl": "./images/sample-3d-dock.jpg",
-      "tags": ["Blender", "3D Print", "PLA+", "Product Design"],
-      "externalLink": "",
-      "date": "2027-01"
     },
     {
       "id": "blk-3d-02",
       "type": "project",
       "visible": true,
-      "featured": false,
+      "featured": true,
       "title": "3D Ceramic Mug & Packaging Render Kit",
       "category": "3D Modeling",
       "shortDescription": "Photorealistic Cycles studio lighting setup for client print previews.",
       "fullDescription": "Custom Blender PBR shader and studio rim-light rig built to showcase mug wraps, business cards, and boxes to clients before physical production begins.",
       "imageUrl": "./images/sample-3d-render.jpg",
-      "tags": ["Blender Cycles", "3D Mockup", "PBR"],
+      "tags": [
+        "Blender Cycles",
+        "3D Mockup",
+        "PBR"
+      ],
       "externalLink": "",
       "date": "2026-10"
+    },
+    {
+      "id": "blk-3d-01",
+      "type": "project",
+      "visible": true,
+      "featured": false,
+      "title": "Modular Desk & Studio Cable Organizer (STL)",
+      "category": "3D Modeling",
+      "shortDescription": "Clean parametric 3D-printable desk dock modeled in Blender.",
+      "fullDescription": "Precision-modeled in Blender with manifold geometry and support-free overhangs, sliced and tested in matte charcoal PLA+ filament for clean desktop organization.",
+      "imageUrl": "./images/sample-3d-dock.jpg",
+      "tags": [
+        "Blender",
+        "3D Print",
+        "PLA+",
+        "Product Design"
+      ],
+      "externalLink": "",
+      "date": "2027-01"
     }
   ]
 }
