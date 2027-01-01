@@ -13,6 +13,7 @@ export const DEFAULT_CONTENT: PortfolioData = {
     instagramUrl: 'https://www.instagram.com/designify.eg/',
     facebookUrl: 'https://www.facebook.com/designify18/',
     whatsappNumber: '+963 957 898 379',
+    maintenanceMode: true,
   },
   blocks: [
     {
