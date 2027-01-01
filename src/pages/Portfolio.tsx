@@ -72,6 +72,85 @@ export const Portfolio: React.FC = () => {
   const { siteConfig } = data;
   const whatsappClean = siteConfig.whatsappNumber.replace(/[^\d]/g, '');
 
+  if (siteConfig.maintenanceMode) {
+    return (
+      <div className="relative flex min-h-screen flex-col items-center justify-center overflow-hidden bg-[#0B0B0F] px-6 text-center text-[#F4F4F6]">
+        <div
+          className="pointer-events-none absolute inset-0 opacity-20"
+          style={{
+            backgroundImage:
+              'radial-gradient(circle at 50% 35%, var(--accent-primary), transparent 55%)',
+          }}
+        />
+
+        <div className="relative z-10 flex max-w-xl flex-col items-center">
+          <DesignifyLogo brandName={siteConfig.brandName} />
+
+          <div className="mt-8 inline-flex items-center gap-2 rounded-full border border-[#262630] bg-[#14141A] px-3.5 py-1 text-xs font-semibold text-accent">
+            <span className="h-2 w-2 animate-pulse rounded-full bg-accent" />
+            Under Development
+          </div>
+
+          <h1 className="mt-5 text-3xl font-extrabold tracking-tight sm:text-5xl">
+            Crafting something bold in the studio.
+          </h1>
+          <p className="mt-4 text-sm leading-relaxed text-[#A1A1AA] sm:text-base">
+            We&apos;re currently curating our graphic design, custom sublimation prints, and 3D modeling showcase. Check back soon—or reach out directly for custom orders.
+          </p>
+
+          <div className="mt-8 flex flex-wrap justify-center gap-3">
+            {siteConfig.email && (
+              <a
+                href={`mailto:${siteConfig.email}`}
+                className="inline-flex items-center gap-2 rounded-lg border border-[#262630] bg-[#14141A] px-4 py-2.5 text-xs font-semibold text-[#F4F4F6] transition hover:border-accent"
+              >
+                <Mail className="h-4 w-4 text-accent" /> Email
+              </a>
+            )}
+            {siteConfig.instagramUrl && (
+              <a
+                href={siteConfig.instagramUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-2 rounded-lg border border-[#262630] bg-[#14141A] px-4 py-2.5 text-xs font-semibold text-[#F4F4F6] transition hover:border-accent"
+              >
+                <Instagram className="h-4 w-4 text-accent" /> Instagram
+              </a>
+            )}
+            {siteConfig.facebookUrl && (
+              <a
+                href={siteConfig.facebookUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-2 rounded-lg border border-[#262630] bg-[#14141A] px-4 py-2.5 text-xs font-semibold text-[#F4F4F6] transition hover:border-accent"
+              >
+                <Facebook className="h-4 w-4 text-accent" /> Facebook
+              </a>
+            )}
+            {whatsappClean && (
+              <a
+                href={`https://wa.me/${whatsappClean}`}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-2 rounded-lg border border-[#262630] bg-[#14141A] px-4 py-2.5 text-xs font-semibold text-[#F4F4F6] transition hover:border-accent"
+              >
+                <MessageCircle className="h-4 w-4 text-accent" /> WhatsApp
+              </a>
+            )}
+          </div>
+        </div>
+
+        <Link
+          to="/admin"
+          title="Studio Admin"
+          className="fixed bottom-5 right-5 z-10 rounded-lg border border-[#262630] bg-[#14141A] p-2.5 text-[#71717A] transition hover:border-[#3F3F50] hover:text-accent"
+        >
+          <Lock className="h-4 w-4" />
+        </Link>
+      </div>
+    );
+  }
+
   return (
     <div className="min-h-screen bg-[#0B0B0F] text-[#F4F4F6]">
       {/* Sticky Navbar */}
