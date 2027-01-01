@@ -8,7 +8,8 @@
     "email": "designify.eg@gmail.com",
     "instagramUrl": "https://instagram.com/designify.eg/",
     "facebookUrl": "https://facebook.com/designify18/",
-    "whatsappNumber": "+963 957 898 379"
+    "whatsappNumber": "+963 957 898 379",
+    "maintenanceMode": true
   },
   "blocks": [
     {
