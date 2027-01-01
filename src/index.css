@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Designify Signature Brushstroke Orange */
+  --accent-primary: #F9691E;
+  --accent-hover: #FF7E3B;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #0B0B0F;
+  color: #F4F4F6;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0B0B0F;
+}
+::-webkit-scrollbar-thumb {
+  background: #262630;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3F3F50;
+}
