@@ -12,6 +12,8 @@ import {
   loadPortfolioContent, saveLocalDraft,
 } from '../utils/storage';
 
+type StringSiteField = Exclude<keyof SiteConfig, 'maintenanceMode'>;
+
 const EMPTY_BLOCK = (): ContentBlock => ({
   id: `blk-${Date.now()}`,
   type: 'project',
@@ -34,7 +36,6 @@ export const Admin: React.FC = () => {
   const [tab, setTab] = useState<'blocks' | 'settings'>('blocks');
   const [helpOpen, setHelpOpen] = useState(false);
 
-  // Drawer / Modal state
   const [editing, setEditing] = useState<ContentBlock | null>(null);
   const [tagsText, setTagsText] = useState('');
   const [confirmDelete, setConfirmDelete] = useState<ContentBlock | null>(null);
@@ -151,7 +152,7 @@ export const Admin: React.FC = () => {
     notify('Cleared local drafts & reloaded live content.json.');
   };
 
-  const updateSiteField = (field: keyof SiteConfig, val: string) => {
+  const updateSiteField = (field: StringSiteField, val: string) => {
     if (!data) return;
     setData({ ...data, siteConfig: { ...data.siteConfig, [field]: val } });
   };
@@ -388,7 +389,7 @@ export const Admin: React.FC = () => {
                 ['instagramUrl', 'Instagram URL'],
                 ['facebookUrl', 'Facebook URL'],
                 ['whatsappNumber', 'WhatsApp Number (e.g. 9639xxxxxxx)'],
-              ] as [keyof SiteConfig, string][]
+              ] as [StringSiteField, string][]
             ).map(([key, label]) => (
               <div key={key}>
                 <label className="mb-1.5 block text-xs font-semibold text-[#A1A1AA]">{label}</label>
@@ -419,6 +420,26 @@ export const Admin: React.FC = () => {
                 onChange={(e) => updateSiteField('aboutText', e.target.value)}
                 className="w-full rounded-lg border border-[#262630] bg-[#1A1A22] px-3 py-2 text-sm text-[#F4F4F6] focus:border-accent focus:outline-none"
               />
+            </div>
+
+            <div className="sm:col-span-2 rounded-xl border border-[#262630] bg-[#1A1A22] p-4">
+              <label className="flex cursor-pointer items-center gap-3 text-sm font-semibold text-[#F4F4F6]">
+                <input
+                  type="checkbox"
+                  checked={Boolean(data.siteConfig.maintenanceMode)}
+                  onChange={(e) =>
+                    setData({
+                      ...data,
+                      siteConfig: { ...data.siteConfig, maintenanceMode: e.target.checked },
+                    })
+                  }
+                  className="h-4 w-4 accent-[#F9691E]"
+                />
+                Maintenance Mode (Show &quot;Under Development&quot; screen on public site)
+              </label>
+              <p className="mt-1 pl-7 text-xs text-[#71717A]">
+                You can still edit and preview everything here at /#/admin. Uncheck and export content.json when ready to launch.
+              </p>
             </div>
 
             <div className="sm:col-span-2 pt-2">
